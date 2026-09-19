@@ -1,4 +1,4 @@
-# CLAUDE.md — Loki-Saga
+# AGENTS.md — Loki-Saga
 
 このリポジトリで作業するAIエージェント向けの指示書。
 
@@ -27,7 +27,7 @@
 旧ルール「`translations/<スラッグ>.md` をそのまま転載する」(2026-08-13)は廃止した。
 `articles/tryhackme-windows-fundamentals-1.md`・`-2.md`・`tryhackme-cryptography-basics.md`
 と同じく、Task単位に内容を要約し「学んだこと」「関連キーワード」の節を添える形で書く
-(translations の原文・和訳ブロックの丸ごと転載はしない)。詳細は `thm/CLAUDE.md` の
+(translations の原文・和訳ブロックの丸ごと転載はしない)。詳細は `thm/AGENTS.md` の
 「記事化について」を参照し、そちらを正とする。
 
 以下の文体ルールのうち、**一人称「私」・です/ます調・専門用語の初出注釈・多少のユーモア・
