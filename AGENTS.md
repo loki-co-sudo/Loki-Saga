@@ -77,7 +77,7 @@ THM記事には適用しない(アプリ開発などTHM以外のネタの記事�
   (「プッシュしていいよ」等)を得てから、pushおよび `post:qiita --confirm` を実行する。
 - **TryHackMeのルーム攻略記事は、flag(正解の文字列)そのものを載せない。** 手法・考え方の
   説明にとどめる(ユーザーが個別にTryHackMeの規約を確認した上で例外を認めない限り)。
-- 情報セキュリティ系の自作ツール(Loki-Hearing・Loki-KillSwitch・
+- 情報セキュリティ系の自作ツール(Loki-Healing・Loki-KillSwitch・
   Loki-Protection-for-Kali-Linux・Loki-Watchtower)を記事化する場合、**実装コードそのものは
   載せない。** 設計判断・学びの言語化にとどめる(公開リポジトリではないため)。
 - `.env` の `QIITA_TOKEN` をコミットしない。チャットにも貼らない。
